@@ -10,7 +10,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap">
 <link rel="stylesheet" href="assets/css/winjustice.css">
-</head>
+<style>
+.wj-gate{min-height:62vh;display:flex;align-items:center;background:#012C63;color:#fff;padding:96px 24px}
+.wj-gate__in{max-width:760px;margin:0 auto;text-align:center}
+.wj-gate__eyebrow{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:#B9CBEA;margin-bottom:18px}
+.wj-gate h1{font-weight:500;font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.2;margin:0 0 18px;color:#fff}
+.wj-gate p{color:#DCE4F3;font-size:1.02rem;line-height:1.7;margin:0 auto 30px;max-width:600px}
+.wj-gate .wj-ribbon{margin:0 auto 28px;display:flex}
+.wj-gate a.wj-btn{display:inline-block;background:#fff;color:#012C63;padding:14px 26px;font-weight:600;font-size:.84rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;margin:0 6px 10px}
+.wj-gate a.wj-btn--ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.wj-wm{position:fixed;left:18px;bottom:18px;z-index:80;background:rgba(1,44,99,.92);color:#fff;font:600 .66rem/1 Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:9px 12px;border-radius:2px;pointer-events:none}
+.wj-wm span{color:#B9CBEA;font-weight:400;letter-spacing:.04em;text-transform:none;margin-left:8px}
+@media (max-width:680px){.wj-wm{left:10px;bottom:10px;font-size:.58rem}.wj-wm span{display:none}}
+</style></head>
 <body class="wj-body">
 <a class="wj-sr" href="#wj-main">Skip to content</a>
 <div class="wj-utility">
@@ -308,40 +320,7 @@
 		<p class="wj-mnav__lang">EN &nbsp;|&nbsp; <span lang="ar">عربي</span></p>
 	</div>
 </div>
-<main id="wj-main">
-	<section class="wj-hero wj-phero">
-		<div class="wj-hero__bg" style="background-image:url('https://images.unsplash.com/photo-1573167507387-6b4b98cb7c13?auto=format&amp;fit=crop&amp;w=2000&amp;q=80')"></div>
-		<div class="wj-container">
-			<div class="wj-hero__inner">
-				<nav class="wj-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>Newsletter</span></nav>				<span class="wj-eyebrow">Newsletter</span>				<h1>Litigation Funding MENA Insight</h1>
-				<span class="wj-ribbon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>				<p>One issue a month on dispute finance, arbitration and the courts of the region, written for claimants, general counsel and practitioners. No marketing, and you can leave at any time.</p>							</div>
-		</div>
-	</section>
-	<section class="wj-section">
-	<div class="wj-container">
-		<div class="wj-layout" style="grid-template-columns:1fr 1fr;gap:64px">
-			<div>
-				<h2 style="font-size:1.6rem">Subscribe</h2>
-								<form id="wj-form" class="wj-form" method="post" action="#" onsubmit="event.preventDefault();this.insertAdjacentHTML('beforebegin','<div class=&quot;wj-notice&quot;>Preview mode: in WordPress this submission is emailed to your team and stored under Funding Enquiries.</div>');">					<div class="wj-field"><label for="n-name">Name</label><input id="n-name" type="text" name="wj_name"></div>
-					<div class="wj-field"><label for="n-email">Work email *</label><input id="n-email" type="email" name="wj_email" required></div>
-					<div class="wj-field"><label for="n-org">Organisation</label><input id="n-org" type="text" name="wj_organisation"></div>
-					<div class="wj-field"><label for="n-role">Role</label><select id="n-role" name="wj_role"><option>In-house counsel</option><option>Law firm</option><option>Business owner or executive</option><option>Insolvency practitioner</option><option>Funder, insurer or broker</option><option>Academic or student</option><option>Other</option></select></div>
-					<div class="wj-field wj-full"><label class="wj-consent"><input type="checkbox" required> <span>I agree to receive the newsletter and have read the <a href="privacy-policy.html">Privacy Policy</a>.</span></label></div>
-					<div class="wj-field wj-full"><button class="wj-btn" type="submit">Subscribe<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
-				</form>
-			</div>
-			<div>
-				<h2 style="font-size:1.6rem">Recent issues</h2>
-				<div class="wj-list-cards" style="grid-template-columns:1fr">
-					<a href="knowledge-hub.html"><span class="wj-card__num">Issue 35</span><h3>Litigation funding for intellectual-property disputes</h3><p>Why IP claims suit funding, how damages are modelled, and what the AI training-data cases mean for rights-holders.</p></a>
-					<a href="knowledge-hub.html"><span class="wj-card__num">Issue 34</span><h3>Dubai vs Abu Dhabi: courts and arbitration institutions compared</h3><p>DIFC and ADGM, DIAC and arbitrateAD: the practical differences for a funded claimant.</p></a>
-					<a href="knowledge-hub.html"><span class="wj-card__num">Issue 33</span><h3>Litigation funding vs contingency fees in the UAE</h3><p>Two arrangements that are often confused, and why the distinction matters for advocates and claimants.</p></a>
-				</div>
-			</div>
-		</div>
-	</div>
-</section>
-</main>
+<main id="wj-main"><section class="wj-gate"><div class="wj-gate__in"><div class="wj-gate__eyebrow">Part of the full build</div><h1>Newsletter</h1><div class="wj-ribbon"><i></i><i></i><i></i><i></i></div><p>This page is written and built as part of the complete website. In this preview a selection of pages is open so that the standard, depth and structure can be judged; the remaining pages are delivered with the full project.</p><a class="wj-btn" href="index.html">Back to the home page</a><a class="wj-btn wj-btn--ghost" href="what-is-litigation-funding.html">See an open page</a></div></section></main>
 <footer class="wj-footer">
 	<div class="wj-container">
 		<div class="wj-footer__top">
@@ -448,5 +427,5 @@ Abu Dhabi, United Arab Emirates</span></li>
 	<script type="application/json" id="wj-chat-kb">{"links":{"apply":"apply-for-funding.html","assess":"case-assessment.html","cost":"cost-of-litigation-funding.html","what":"what-is-litigation-funding.html","how":"how-litigation-funding-works.html","criteria":"funding-criteria.html","contact":"contact.html","framework":"legal-framework.html","lawfirms":"law-firms.html","sectors":"sectors.html","juris":"jurisdictions.html","team":"our-team.html","faq":"faq.html","enforce":"award-and-judgment-enforcement.html","arb":"arbitration-funding.html"},"phone":"+971 50 558 0000","email":"info@winjustice.com"}</script>
 </div>
 <button class="wj-totop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<script src="assets/js/winjustice.js"></script></body>
+<script src="assets/js/winjustice.js"></script><div class="wj-wm">Confidential preview<span>Prepared for WinJustice · 14-day access</span></div><script>(function(){var EXP=new Date('2026-12-28T00:00:00+04:00');if(new Date()>=EXP){document.documentElement.innerHTML='<head><meta charset="utf-8"><title>Preview expired</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet"></head><body style="margin:0;font-family:Montserrat,sans-serif;background:#012C63;color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px"><div><div style="font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:#B9CBEA;margin-bottom:16px">WinJustice website proposal</div><h1 style="font-weight:500;font-size:2rem;margin:0 0 14px">This preview has expired.</h1><p style="color:#DCE4F3;line-height:1.7;margin:0">The 14-day access period has ended. Please contact Jana to reopen the preview.</p></div></body>';}})();</script></body>
 </html>

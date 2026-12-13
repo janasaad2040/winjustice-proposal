@@ -10,7 +10,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap">
 <link rel="stylesheet" href="assets/css/winjustice.css">
-</head>
+<style>
+.wj-gate{min-height:62vh;display:flex;align-items:center;background:#012C63;color:#fff;padding:96px 24px}
+.wj-gate__in{max-width:760px;margin:0 auto;text-align:center}
+.wj-gate__eyebrow{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:#B9CBEA;margin-bottom:18px}
+.wj-gate h1{font-weight:500;font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.2;margin:0 0 18px;color:#fff}
+.wj-gate p{color:#DCE4F3;font-size:1.02rem;line-height:1.7;margin:0 auto 30px;max-width:600px}
+.wj-gate .wj-ribbon{margin:0 auto 28px;display:flex}
+.wj-gate a.wj-btn{display:inline-block;background:#fff;color:#012C63;padding:14px 26px;font-weight:600;font-size:.84rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;margin:0 6px 10px}
+.wj-gate a.wj-btn--ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.wj-wm{position:fixed;left:18px;bottom:18px;z-index:80;background:rgba(1,44,99,.92);color:#fff;font:600 .66rem/1 Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:9px 12px;border-radius:2px;pointer-events:none}
+.wj-wm span{color:#B9CBEA;font-weight:400;letter-spacing:.04em;text-transform:none;margin-left:8px}
+@media (max-width:680px){.wj-wm{left:10px;bottom:10px;font-size:.58rem}.wj-wm span{display:none}}
+</style></head>
 <body class="wj-body">
 <a class="wj-sr" href="#wj-main">Skip to content</a>
 <div class="wj-utility">
@@ -308,50 +320,7 @@
 		<p class="wj-mnav__lang">EN &nbsp;|&nbsp; <span lang="ar">عربي</span></p>
 	</div>
 </div>
-<main id="wj-main">
-	<section class="wj-hero wj-phero">
-		<div class="wj-hero__bg" style="background-image:url('https://images.unsplash.com/photo-1769160853964-402d56a943b3?auto=format&amp;fit=crop&amp;w=2000&amp;q=80')"></div>
-		<div class="wj-container">
-			<div class="wj-hero__inner">
-				<nav class="wj-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span><a href="how-we-work.html">Our Process</a></span><span>Apply for Funding</span></nav>				<span class="wj-eyebrow">How We Work</span>				<h1>Apply for Funding</h1>
-				<span class="wj-ribbon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>				<p>Tell us about your claim in outline. This is all we need for an initial view, which we aim to give within two working days. Please do not attach confidential documents at this stage; we will send our non-disclosure agreement first.</p>							</div>
-		</div>
-	</section>
-	<section class="wj-section">
-	<div class="wj-container">
-		<div class="wj-layout">
-			<div>
-								<form id="wj-form" class="wj-form" method="post" action="#" onsubmit="event.preventDefault();this.insertAdjacentHTML('beforebegin','<div class=&quot;wj-notice&quot;>Preview mode: in WordPress this submission is emailed to your team and stored under Funding Enquiries.</div>');">					<div class="wj-field wj-full"><h3 style="margin-bottom:4px">About you</h3></div>
-					<div class="wj-field"><label for="f-name">Full name *</label><input id="f-name" type="text" name="wj_name" required></div>
-					<div class="wj-field"><label for="f-role">You are *</label><select id="f-role" name="wj_role" required><option value="">Select</option><option>The claimant</option><option>In-house counsel</option><option>External lawyer acting for the claimant</option><option>Insolvency practitioner</option><option>Adviser or introducer</option><option>Other</option></select></div>
-					<div class="wj-field"><label for="f-email">Email *</label><input id="f-email" type="email" name="wj_email" required></div>
-					<div class="wj-field"><label for="f-phone">Phone</label><input id="f-phone" type="tel" name="wj_phone"></div>
-					<div class="wj-field"><label for="f-org">Organisation</label><input id="f-org" type="text" name="wj_organisation"></div>
-					<div class="wj-field"><label for="f-country">Country</label><input id="f-country" type="text" name="wj_country" placeholder="United Arab Emirates"></div>
-
-					<div class="wj-field wj-full" style="margin-top:20px"><h3 style="margin-bottom:4px">About the claim</h3></div>
-					<div class="wj-field"><label for="f-type">Type of dispute *</label><select id="f-type" name="wj_claim_type" required><option value="">Select</option><option>Construction and infrastructure</option><option>Energy and natural resources</option><option>Intellectual property</option><option>Luxury and brand protection</option><option>Data, privacy and technology</option><option>Banking and finance</option><option>Shareholder, JV and commercial</option><option>Real estate</option><option>International trade and shipping</option><option>Enforcement of an award or judgment</option><option>Other commercial</option></select></div>
-					<div class="wj-field"><label for="f-forum">Forum *</label><select id="f-forum" name="wj_forum" required><option value="">Select</option><option>UAE onshore courts</option><option>DIFC Courts</option><option>ADGM Courts</option><option>DIAC arbitration</option><option>arbitrateAD arbitration</option><option>ICC / LCIA / SIAC or other international arbitration</option><option>Other GCC or MENA court</option><option>Foreign court</option><option>Not yet determined</option></select></div>
-					<div class="wj-field"><label for="f-stage">Stage *</label><select id="f-stage" name="wj_stage" required><option value="">Select</option><option>Pre-action</option><option>Proceedings issued</option><option>Advanced (evidence or hearing)</option><option>Judgment or award obtained</option><option>Appeal or set-aside</option></select></div>
-					<div class="wj-field"><label for="f-value">Realistic claim value (AED or USD) *</label><input id="f-value" type="text" name="wj_value" required placeholder="e.g. AED 25,000,000"></div>
-					<div class="wj-field"><label for="f-budget">Estimated legal budget to conclusion</label><input id="f-budget" type="text" name="wj_budget" placeholder="If known"></div>
-					<div class="wj-field"><label for="f-counsel">Current legal counsel</label><input id="f-counsel" type="text" name="wj_counsel" placeholder="Firm name, or 'not yet instructed'"></div>
-					<div class="wj-field wj-full"><label for="f-msg">Outline of the claim *</label><textarea id="f-msg" name="wj_message" required placeholder="Who the parties are, what happened, the legal basis of the claim, the defendant's ability to pay, and anything else you consider important. No confidential documents, please."></textarea><small>Approximately 150 to 400 words is ideal.</small></div>
-					<div class="wj-field"><label for="f-ref">How did you hear about WinJustice?</label><input id="f-ref" type="text" name="wj_referrer"></div>
-					<div class="wj-field wj-full"><label class="wj-consent"><input type="checkbox" required> <span>I confirm that the information above is accurate to the best of my knowledge, that I have authority to share it, and that I have read the <a href="privacy-policy.html">Privacy Policy</a>. I understand that this is not an application for a loan and that no funding commitment arises until a written agreement is signed.</span></label></div>
-					<div class="wj-field wj-full"><button class="wj-btn" type="submit">Submit confidential outline<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
-				</form>
-			</div>
-			<aside class="wj-side">
-				<div class="wj-side__box wj-side__box--navy"><h4>What happens next</h4>
-					<ol style="margin:0 0 0 1.1em;font-size:.92rem;color:#DCE4F3"><li style="margin-bottom:8px">We acknowledge your outline the same day.</li><li style="margin-bottom:8px">Within two working days you receive an initial view and, if we wish to proceed, our NDA.</li><li style="margin-bottom:8px">Once signed, we request the documents we need and begin due diligence.</li><li>A term sheet follows if the claim qualifies.</li></ol></div>
-				<div class="wj-side__box"><h4>Prefer to talk first?</h4><p style="font-size:.92rem">+971 50 558 0000<br><a href="mailto:info@winjustice.com">info@winjustice.com</a></p><p style="font-size:.85rem;color:var(--wj-muted)">Sunday to Thursday, 9:00 to 18:00 (GST, UTC+4)</p></div>
-				<div class="wj-side__box"><h4>Before you apply</h4><ul><li><a href="funding-criteria.html">Our funding criteria</a></li><li><a href="case-assessment.html">Two-minute case assessment</a></li><li><a href="how-we-work.html">Our process</a></li><li><a href="faq.html">Frequently asked questions</a></li></ul></div>
-			</aside>
-		</div>
-	</div>
-</section>
-</main>
+<main id="wj-main"><section class="wj-gate"><div class="wj-gate__in"><div class="wj-gate__eyebrow">Part of the full build</div><h1>Apply for Funding</h1><div class="wj-ribbon"><i></i><i></i><i></i><i></i></div><p>This page is written and built as part of the complete website. In this preview a selection of pages is open so that the standard, depth and structure can be judged; the remaining pages are delivered with the full project.</p><a class="wj-btn" href="index.html">Back to the home page</a><a class="wj-btn wj-btn--ghost" href="what-is-litigation-funding.html">See an open page</a></div></section></main>
 <footer class="wj-footer">
 	<div class="wj-container">
 		<div class="wj-footer__top">
@@ -458,5 +427,5 @@ Abu Dhabi, United Arab Emirates</span></li>
 	<script type="application/json" id="wj-chat-kb">{"links":{"apply":"apply-for-funding.html","assess":"case-assessment.html","cost":"cost-of-litigation-funding.html","what":"what-is-litigation-funding.html","how":"how-litigation-funding-works.html","criteria":"funding-criteria.html","contact":"contact.html","framework":"legal-framework.html","lawfirms":"law-firms.html","sectors":"sectors.html","juris":"jurisdictions.html","team":"our-team.html","faq":"faq.html","enforce":"award-and-judgment-enforcement.html","arb":"arbitration-funding.html"},"phone":"+971 50 558 0000","email":"info@winjustice.com"}</script>
 </div>
 <button class="wj-totop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<script src="assets/js/winjustice.js"></script></body>
+<script src="assets/js/winjustice.js"></script><div class="wj-wm">Confidential preview<span>Prepared for WinJustice · 14-day access</span></div><script>(function(){var EXP=new Date('2026-12-28T00:00:00+04:00');if(new Date()>=EXP){document.documentElement.innerHTML='<head><meta charset="utf-8"><title>Preview expired</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet"></head><body style="margin:0;font-family:Montserrat,sans-serif;background:#012C63;color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px"><div><div style="font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:#B9CBEA;margin-bottom:16px">WinJustice website proposal</div><h1 style="font-weight:500;font-size:2rem;margin:0 0 14px">This preview has expired.</h1><p style="color:#DCE4F3;line-height:1.7;margin:0">The 14-day access period has ended. Please contact Jana to reopen the preview.</p></div></body>';}})();</script></body>
 </html>

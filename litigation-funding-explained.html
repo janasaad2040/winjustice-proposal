@@ -10,7 +10,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap">
 <link rel="stylesheet" href="assets/css/winjustice.css">
-</head>
+<style>
+.wj-gate{min-height:62vh;display:flex;align-items:center;background:#012C63;color:#fff;padding:96px 24px}
+.wj-gate__in{max-width:760px;margin:0 auto;text-align:center}
+.wj-gate__eyebrow{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:#B9CBEA;margin-bottom:18px}
+.wj-gate h1{font-weight:500;font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.2;margin:0 0 18px;color:#fff}
+.wj-gate p{color:#DCE4F3;font-size:1.02rem;line-height:1.7;margin:0 auto 30px;max-width:600px}
+.wj-gate .wj-ribbon{margin:0 auto 28px;display:flex}
+.wj-gate a.wj-btn{display:inline-block;background:#fff;color:#012C63;padding:14px 26px;font-weight:600;font-size:.84rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;margin:0 6px 10px}
+.wj-gate a.wj-btn--ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.wj-wm{position:fixed;left:18px;bottom:18px;z-index:80;background:rgba(1,44,99,.92);color:#fff;font:600 .66rem/1 Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:9px 12px;border-radius:2px;pointer-events:none}
+.wj-wm span{color:#B9CBEA;font-weight:400;letter-spacing:.04em;text-transform:none;margin-left:8px}
+@media (max-width:680px){.wj-wm{left:10px;bottom:10px;font-size:.58rem}.wj-wm span{display:none}}
+</style></head>
 <body class="wj-body">
 <a class="wj-sr" href="#wj-main">Skip to content</a>
 <div class="wj-utility">
@@ -308,45 +320,7 @@
 		<p class="wj-mnav__lang">EN &nbsp;|&nbsp; <span lang="ar">عربي</span></p>
 	</div>
 </div>
-<main id="wj-main">
-	<section class="wj-hero wj-phero">
-		<div class="wj-hero__bg" style="background-image:url('https://images.unsplash.com/photo-1780396070926-5abdd2a7928a?auto=format&amp;fit=crop&amp;w=2000&amp;q=80')"></div>
-		<div class="wj-container">
-			<div class="wj-hero__inner">
-				<nav class="wj-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>Litigation Funding Explained</span></nav>				<span class="wj-eyebrow">Litigation Funding Explained</span>				<h1>Litigation Funding Explained</h1>
-				<span class="wj-ribbon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>				<p>A complete, plain-language guide to dispute finance for claimants, general counsel and lawyers in the UAE and beyond. Start with the basics or go straight to the detail.</p>							</div>
-		</div>
-	</section>
-	<section class="wj-section">
-	<div class="wj-container">
-		<div class="wj-section-head wj-reveal"><span class="wj-eyebrow">The guide</span><h2>Seven chapters, written for people who have to make a decision.</h2><span class="wj-ribbon" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>		<div class="wj-list-cards" style="grid-template-columns:repeat(3,1fr)"><a href="what-is-litigation-funding.html" class="wj-reveal"><span class="wj-card__num">01</span><h3>What is Litigation Funding?</h3><p>Litigation funding (third-party funding) explained in plain terms: non-recourse capital provided to a claimant in exchange for a share of the proceeds if the case succeeds.</p></a><a href="how-litigation-funding-works.html" class="wj-reveal"><span class="wj-card__num">02</span><h3>How It Works</h3><p>From first conversation to recovery: the mechanics of a litigation funding agreement, the waterfall, who controls the case, and what happens if the claim loses.</p></a><a href="cost-of-litigation-funding.html" class="wj-reveal"><span class="wj-card__num">03</span><h3>Cost &amp; Pricing</h3><p>How litigation funders price risk: multiples, percentage of proceeds, hybrid structures, the budget, adverse costs and worked illustrations.</p></a><a href="litigation-funding-vs-alternatives.html" class="wj-reveal"><span class="wj-card__num">04</span><h3>Funding vs Alternatives</h3><p>Litigation funding compared with self-funding, bank loans, contingency fees, conditional fee agreements, ATE insurance and claim assignment.</p></a><a href="legal-framework.html" class="wj-reveal"><span class="wj-card__num">05</span><h3>Legal Framework</h3><p>The rules governing third-party funding: DIFC Practice Direction 2/2017, ADGM Litigation Funding Rules 2019, DIAC Rules 2022, arbitrateAD Rules 2024, ICC and international practice.</p></a><a href="glossary.html" class="wj-reveal"><span class="wj-card__num">06</span><h3>Glossary</h3><p>Key terms in litigation finance defined: non-recourse, waterfall, LFA, adverse costs, ATE, portfolio funding, monetisation, security for costs and more.</p></a><a href="faq.html" class="wj-reveal"><span class="wj-card__num">07</span><h3>FAQ</h3><p>Answers to the questions claimants, in-house counsel and law firms ask most about litigation funding with WinJustice.</p></a></div>	</div>
-</section>
-<section class="wj-section wj-section--light">
-	<div class="wj-container">
-		<div class="wj-split">
-			<div class="wj-split__text wj-reveal">
-				<span class="wj-eyebrow">In one paragraph</span>
-				<h2>Litigation funding in sixty seconds</h2>
-				<span class="wj-ribbon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>				<p class="wj-lead">A litigation funder pays the costs of pursuing a legal claim, such as lawyers, experts, court and tribunal fees, in exchange for an agreed share of the proceeds if the claim succeeds. The funding is non-recourse: if the claim fails, the claimant does not repay the funder. The claimant keeps control of the case and its lawyers. The funder, having analysed the claim and put its own capital at risk, has every interest in a full and fair recovery.</p>
-				<p>Dispute finance began in Australia and the United Kingdom in the 1990s, grew rapidly in the United States and Europe in the 2010s, and has become a standard tool for corporates, law firms and insolvency practitioners worldwide. The UAE now has a framework of its own, and WinJustice was the first funder established here to use it.</p>
-			</div>
-			<div class="wj-split__media wj-reveal"><img src="https://images.unsplash.com/photo-1768839719921-6a554fb3e847?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="Scales of justice"><div class="wj-frame"></div></div>
-		</div>
-	</div>
-</section>
-<section class="wj-section">
-	<div class="wj-container">
-		<div class="wj-section-head wj-reveal"><span class="wj-eyebrow">Key facts</span><h2>What every claimant should know before the first conversation</h2><span class="wj-ribbon" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>		<div class="wj-grid wj-grid--3"><div class="wj-card wj-reveal"><span class="wj-card__num">01</span><h3>It is not a loan</h3><p>Nothing is repayable unless the claim recovers money. There is no interest accruing against the claimant and no security over the claimant's other assets.</p></div><div class="wj-card wj-reveal"><span class="wj-card__num">02</span><h3>It is selective</h3><p>Funders decline the great majority of applications. A funded claim has passed an independent, commercially rigorous review.</p></div><div class="wj-card wj-reveal"><span class="wj-card__num">03</span><h3>It is priced to risk</h3><p>Returns are set as a multiple of the investment, a share of proceeds or a combination, and reflect the funder's risk of losing everything.</p></div><div class="wj-card wj-reveal"><span class="wj-card__num">04</span><h3>It is regulated here</h3><p>The DIFC, ADGM, DIAC and arbitrateAD all have rules on funding. They make it transparent; none of them restricts a claimant from using it.</p></div><div class="wj-card wj-reveal"><span class="wj-card__num">05</span><h3>It preserves control</h3><p>A reputable funder does not direct the case. Strategy and settlement remain with the claimant and counsel.</p></div><div class="wj-card wj-reveal"><span class="wj-card__num">06</span><h3>It is confidential</h3><p>Funding is arranged under NDA and, in most forums, only the existence of funding and the funder's identity are disclosed, not the terms.</p></div></div>	</div>
-</section>
-	<section class="wj-cta">
-		<div class="wj-cta__bg" style="background-image:url('https://images.unsplash.com/photo-1624317937315-0ced8736c9e9?auto=format&amp;fit=crop&amp;w=1600&amp;q=80')"></div>
-		<div class="wj-container">
-			<div class="wj-reveal"><h2>Ready to test your claim?</h2><p>Our two-minute case assessment tells you whether your matter has the features funders look for, before you speak to anyone.</p></div>
-			<div class="wj-cta__actions wj-reveal">
-				<a class="wj-btn wj-btn--white" href="apply-for-funding.html">Apply for Funding<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>				<a class="wj-btn wj-btn--outline-white" href="contact.html">Speak to Our Team</a>			</div>
-		</div>
-	</section>
-	</main>
+<main id="wj-main"><section class="wj-gate"><div class="wj-gate__in"><div class="wj-gate__eyebrow">Part of the full build</div><h1>Litigation Funding Explained</h1><div class="wj-ribbon"><i></i><i></i><i></i><i></i></div><p>This page is written and built as part of the complete website. In this preview a selection of pages is open so that the standard, depth and structure can be judged; the remaining pages are delivered with the full project.</p><a class="wj-btn" href="index.html">Back to the home page</a><a class="wj-btn wj-btn--ghost" href="what-is-litigation-funding.html">See an open page</a></div></section></main>
 <section class="wj-prefooter">
 	<div class="wj-container">
 		<div>
@@ -465,5 +439,5 @@ Abu Dhabi, United Arab Emirates</span></li>
 	<script type="application/json" id="wj-chat-kb">{"links":{"apply":"apply-for-funding.html","assess":"case-assessment.html","cost":"cost-of-litigation-funding.html","what":"what-is-litigation-funding.html","how":"how-litigation-funding-works.html","criteria":"funding-criteria.html","contact":"contact.html","framework":"legal-framework.html","lawfirms":"law-firms.html","sectors":"sectors.html","juris":"jurisdictions.html","team":"our-team.html","faq":"faq.html","enforce":"award-and-judgment-enforcement.html","arb":"arbitration-funding.html"},"phone":"+971 50 558 0000","email":"info@winjustice.com"}</script>
 </div>
 <button class="wj-totop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<script src="assets/js/winjustice.js"></script></body>
+<script src="assets/js/winjustice.js"></script><div class="wj-wm">Confidential preview<span>Prepared for WinJustice · 14-day access</span></div><script>(function(){var EXP=new Date('2026-12-28T00:00:00+04:00');if(new Date()>=EXP){document.documentElement.innerHTML='<head><meta charset="utf-8"><title>Preview expired</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet"></head><body style="margin:0;font-family:Montserrat,sans-serif;background:#012C63;color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px"><div><div style="font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:#B9CBEA;margin-bottom:16px">WinJustice website proposal</div><h1 style="font-weight:500;font-size:2rem;margin:0 0 14px">This preview has expired.</h1><p style="color:#DCE4F3;line-height:1.7;margin:0">The 14-day access period has ended. Please contact Jana to reopen the preview.</p></div></body>';}})();</script></body>
 </html>

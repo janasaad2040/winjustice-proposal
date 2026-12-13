@@ -10,7 +10,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap">
 <link rel="stylesheet" href="assets/css/winjustice.css">
-</head>
+<style>
+.wj-gate{min-height:62vh;display:flex;align-items:center;background:#012C63;color:#fff;padding:96px 24px}
+.wj-gate__in{max-width:760px;margin:0 auto;text-align:center}
+.wj-gate__eyebrow{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:#B9CBEA;margin-bottom:18px}
+.wj-gate h1{font-weight:500;font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.2;margin:0 0 18px;color:#fff}
+.wj-gate p{color:#DCE4F3;font-size:1.02rem;line-height:1.7;margin:0 auto 30px;max-width:600px}
+.wj-gate .wj-ribbon{margin:0 auto 28px;display:flex}
+.wj-gate a.wj-btn{display:inline-block;background:#fff;color:#012C63;padding:14px 26px;font-weight:600;font-size:.84rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;margin:0 6px 10px}
+.wj-gate a.wj-btn--ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.wj-wm{position:fixed;left:18px;bottom:18px;z-index:80;background:rgba(1,44,99,.92);color:#fff;font:600 .66rem/1 Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:9px 12px;border-radius:2px;pointer-events:none}
+.wj-wm span{color:#B9CBEA;font-weight:400;letter-spacing:.04em;text-transform:none;margin-left:8px}
+@media (max-width:680px){.wj-wm{left:10px;bottom:10px;font-size:.58rem}.wj-wm span{display:none}}
+</style></head>
 <body class="wj-body">
 <a class="wj-sr" href="#wj-main">Skip to content</a>
 <div class="wj-utility">
@@ -308,32 +320,7 @@
 		<p class="wj-mnav__lang">EN &nbsp;|&nbsp; <span lang="ar">عربي</span></p>
 	</div>
 </div>
-<main id="wj-main">
-	<section class="wj-hero wj-phero">
-		<div class="wj-hero__bg" style="background-image:url('https://images.unsplash.com/photo-1573167507387-6b4b98cb7c13?auto=format&amp;fit=crop&amp;w=2000&amp;q=80')"></div>
-		<div class="wj-container">
-			<div class="wj-hero__inner">
-				<nav class="wj-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>Who We Help</span></nav>				<span class="wj-eyebrow">Who We Help</span>				<h1>Who We Help</h1>
-				<span class="wj-ribbon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>				<p>WinJustice funds corporates, SMEs, individuals, law firms, insolvency practitioners and co-funding partners across the UAE and internationally.</p>							</div>
-		</div>
-	</section>
-	<section class="wj-section">
-	<div class="wj-container">
-		<div class="wj-section-head wj-reveal"><span class="wj-eyebrow">Clients</span><h2>Access to justice without financial limits.</h2><p class="wj-lead">WinJustice offers litigation funding to claimants with strong legal cases who are held back by cost. Our clients range from individuals and family businesses to multinational groups, and the lawyers, office-holders and partners who work with them.</p><span class="wj-ribbon" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>		<div class="wj-grid wj-grid--3"><a href="corporates.html" class="wj-pcard wj-reveal wj-pcard--tall"><div class="wj-pcard__img" style="background-image:url('https://images.unsplash.com/photo-1766982690538-b227c835a0b7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80')"></div><div class="wj-pcard__body"><h3>Corporates</h3><p>Litigation funding for corporates and general counsel: move legal spend off the P&amp;L, pursue claims that would.</p><span class="wj-link">Explore<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a href="smes.html" class="wj-pcard wj-reveal wj-pcard--tall"><div class="wj-pcard__img" style="background-image:url('https://images.unsplash.com/photo-1546412414-8035e1776c9a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80')"></div><div class="wj-pcard__body"><h3>SMEs</h3><p>Funding that lets smaller businesses pursue strong claims against larger, better-resourced opponents without.</p><span class="wj-link">Explore<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a href="individuals.html" class="wj-pcard wj-reveal wj-pcard--tall"><div class="wj-pcard__img" style="background-image:url('https://images.unsplash.com/photo-1775163024488-e88e4a71179f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80')"></div><div class="wj-pcard__body"><h3>Individuals</h3><p>Funding for individuals in commercial, investment, partnership and inheritance-related commercial disputes of.</p><span class="wj-link">Explore<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a href="law-firms.html" class="wj-pcard wj-reveal wj-pcard--tall"><div class="wj-pcard__img" style="background-image:url('https://images.unsplash.com/photo-1774898988393-5c752e4d55e9?auto=format&amp;fit=crop&amp;w=1200&amp;q=80')"></div><div class="wj-pcard__body"><h3>Law Firms</h3><p>How law firms work with WinJustice: funding for clients, portfolio facilities, and a predictable.</p><span class="wj-link">Explore<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a href="insolvency-practitioners.html" class="wj-pcard wj-reveal wj-pcard--tall"><div class="wj-pcard__img" style="background-image:url('https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&amp;fit=crop&amp;w=1200&amp;q=80')"></div><div class="wj-pcard__body"><h3>Insolvency Practitioners</h3><p>Funding for liquidators, trustees and administrators pursuing claims on behalf of an estate with no cash to.</p><span class="wj-link">Explore<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a href="co-funding-partners.html" class="wj-pcard wj-reveal wj-pcard--tall"><div class="wj-pcard__img" style="background-image:url('https://images.unsplash.com/photo-1772033762692-22922c5c8a79?auto=format&amp;fit=crop&amp;w=1200&amp;q=80')"></div><div class="wj-pcard__body"><h3>Co-Funding &amp; Partners</h3><p>Co-investment, syndication and referral relationships with international funders, insurers, brokers and.</p><span class="wj-link">Explore<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a></div>	</div>
-</section>
-<section class="wj-section wj-section--navy">
-	<div class="wj-container">
-		<div class="wj-section-head wj-reveal"><span class="wj-eyebrow">Common ground</span><h2>What every funded client receives</h2><span class="wj-ribbon" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>		<div class="wj-grid wj-grid--4"><div class="wj-card wj-reveal wj-card--navy"><span class="wj-card__num">01</span><h3>Confidentiality first</h3><p>A non-disclosure agreement is signed before we review any document. We do not publicise the matters we fund.</p></div><div class="wj-card wj-reveal wj-card--navy"><span class="wj-card__num">02</span><h3>Your case, your counsel</h3><p>You choose your lawyers and keep control of strategy and settlement. We monitor and are consulted; we do not direct.</p></div><div class="wj-card wj-reveal wj-card--navy"><span class="wj-card__num">03</span><h3>A written agreement</h3><p>Budget, return, reporting and the resolution of any disagreement are all set out before any money moves.</p></div><div class="wj-card wj-reveal wj-card--navy"><span class="wj-card__num">04</span><h3>Non-recourse capital</h3><p>If the claim fails, you do not repay our investment. The risk is ours, which is why our assessment is rigorous.</p></div></div>	</div>
-</section>
-	<section class="wj-cta">
-		<div class="wj-cta__bg" style="background-image:url('https://images.unsplash.com/photo-1624317937315-0ced8736c9e9?auto=format&amp;fit=crop&amp;w=1600&amp;q=80')"></div>
-		<div class="wj-container">
-			<div class="wj-reveal"><h2>Have a claim worth pursuing?</h2><p>Tell us about it in confidence. We sign a non-disclosure agreement before reviewing any documents, and we respond to every application.</p></div>
-			<div class="wj-cta__actions wj-reveal">
-				<a class="wj-btn wj-btn--white" href="apply-for-funding.html">Apply for Funding<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>				<a class="wj-btn wj-btn--outline-white" href="contact.html">Speak to Our Team</a>			</div>
-		</div>
-	</section>
-	</main>
+<main id="wj-main"><section class="wj-gate"><div class="wj-gate__in"><div class="wj-gate__eyebrow">Part of the full build</div><h1>Who We Help</h1><div class="wj-ribbon"><i></i><i></i><i></i><i></i></div><p>This page is written and built as part of the complete website. In this preview a selection of pages is open so that the standard, depth and structure can be judged; the remaining pages are delivered with the full project.</p><a class="wj-btn" href="index.html">Back to the home page</a><a class="wj-btn wj-btn--ghost" href="what-is-litigation-funding.html">See an open page</a></div></section></main>
 <section class="wj-prefooter">
 	<div class="wj-container">
 		<div>
@@ -452,5 +439,5 @@ Abu Dhabi, United Arab Emirates</span></li>
 	<script type="application/json" id="wj-chat-kb">{"links":{"apply":"apply-for-funding.html","assess":"case-assessment.html","cost":"cost-of-litigation-funding.html","what":"what-is-litigation-funding.html","how":"how-litigation-funding-works.html","criteria":"funding-criteria.html","contact":"contact.html","framework":"legal-framework.html","lawfirms":"law-firms.html","sectors":"sectors.html","juris":"jurisdictions.html","team":"our-team.html","faq":"faq.html","enforce":"award-and-judgment-enforcement.html","arb":"arbitration-funding.html"},"phone":"+971 50 558 0000","email":"info@winjustice.com"}</script>
 </div>
 <button class="wj-totop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<script src="assets/js/winjustice.js"></script></body>
+<script src="assets/js/winjustice.js"></script><div class="wj-wm">Confidential preview<span>Prepared for WinJustice · 14-day access</span></div><script>(function(){var EXP=new Date('2026-12-28T00:00:00+04:00');if(new Date()>=EXP){document.documentElement.innerHTML='<head><meta charset="utf-8"><title>Preview expired</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet"></head><body style="margin:0;font-family:Montserrat,sans-serif;background:#012C63;color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px"><div><div style="font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:#B9CBEA;margin-bottom:16px">WinJustice website proposal</div><h1 style="font-weight:500;font-size:2rem;margin:0 0 14px">This preview has expired.</h1><p style="color:#DCE4F3;line-height:1.7;margin:0">The 14-day access period has ended. Please contact Jana to reopen the preview.</p></div></body>';}})();</script></body>
 </html>
